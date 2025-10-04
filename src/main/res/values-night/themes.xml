@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- El tema base de tu aplicación. -->
+    <!-- ASEGÚRATE DE QUE EL PARENT TERMINE EN .NoActionBar -->
+    <style name="Base.Theme.Travel" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Aquí puedes personalizar los colores de tu tema si quieres -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+    </style>
+
+    <style name="Theme.Travel" parent="Base.Theme.Travel" />
+</resources>

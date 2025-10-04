@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 1. TEMA BASE DE LA APLICACIÓN (SIN BARRA DE ACCIÓN) -->
+    <style name="Base.Theme.Travel" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Colores personalizados de la app -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <!-- 2. TEMA PRINCIPAL DE LA APLICACIÓN (HEREDA DEL BASE) -->
+    <style name="Theme.Travel" parent="Base.Theme.Travel" />
+
+    <!-- 3. TEMA PARA EL SPLASH SCREEN -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Color de fondo del splash screen -->
+        <item name="windowSplashScreenBackground">#1976D2</item>
+
+        <!-- Ícono que aparecerá en el centro -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/bus_solid_full</item>
+
+        <!-- Tema al que se transicionará después del splash -->
+        <item name="postSplashScreenTheme">@style/Theme.Travel</item>
+    </style>
+
+</resources>

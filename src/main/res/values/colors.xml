@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores existentes -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Nuevos colores para el diseño elegante -->
+    <color name="colorPrimaryDark">#0D47A1</color> <!-- Un azul oscuro y profundo -->
+    <color name="colorPrimary">#1976D2</color>      <!-- Un azul primario más brillante -->
+    <color name="colorAccent">#448AFF</color>       <!-- Un azul para acentos y toques de atención -->
+    <color name="colorBackground">#F5F5F5</color>  <!-- Un gris muy claro para el fondo -->
+    <color name="textColorPrimary">#212121</color>   <!-- Texto principal oscuro -->
+    <color name="textColorSecondary">#757575</color> <!-- Texto secundario gris -->
+</resources>

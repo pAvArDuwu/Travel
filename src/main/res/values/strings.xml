@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Travel</string>
+    <string name="tvRegistroDueno">Registro de Dueño</string>
+    <string name="tvacca">¿No tienes una cuenta? Regístrate aquí</string>
+    <string name="bienvenido_de_vuelta">Bienvenido de Vuelta</string>
+    <string name="inicia_sesi_n_para_continuar">Inicia sesión para continuar</string>
+    <string name="inicia_sesi_n_con">inicia sesión con</string>
+    <string name="elige_una_opci_n_para_comenzar">Elige una opción para comenzar</string>
+    <string name="cerrar_sesi_n">Cerrar Sesión</string>
+    <string name="registro_de_conductor">Registro de Conductor</string>
+</resources>
